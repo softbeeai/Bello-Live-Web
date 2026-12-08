@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     "HD Broadcast",
   ],
   authors: [{ name: "SoftbeeAi" }],
-  metadataBase: new URL("https://bello-live-pro-web.vercel.app"),
+  metadataBase: new URL("https://bello-live-web.vercel.app"),
   openGraph: {
     title: "Bello Live Pro - Go Live. Connect. Earn.",
     description:
       "Join 100K+ broadcasers on Bello Live Pro. Stream in 1080p, chat in real-time, send 3D gifts, and monetize your content.",
-    url: "https://bello-live-pro-web.vercel.app",
+    url: "https://bello-live-web.vercel.app",
     siteName: "Bello Live Pro",
     images: [
       {

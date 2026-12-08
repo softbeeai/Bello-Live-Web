@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://bello-live-pro-web.vercel.app";
+  const baseUrl = "https://bello-live-web.vercel.app";
   const routes = [
     "",
     "/about",

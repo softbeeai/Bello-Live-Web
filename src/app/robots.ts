@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/private/",
     },
-    sitemap: "https://bello-live-pro-web.vercel.app/sitemap.xml",
+    sitemap: "https://bello-live-web.vercel.app/sitemap.xml",
   };
 }
